@@ -1,3 +1,7 @@
+# gcube 1.5.0
+
+* Update stable package metadata
+
 # gcube 1.4.4
 
 * Do not use DOI for grant ID

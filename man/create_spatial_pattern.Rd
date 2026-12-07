@@ -96,9 +96,9 @@ ggplot() +
 \seealso{
 \code{\link[gstat:vgm]{gstat::vgm()}} and its \code{range} argument
 
-Other occurrence: 
-\code{\link{sample_occurrences_from_raster}()},
-\code{\link{simulate_random_walk}()},
-\code{\link{simulate_timeseries}()}
+Other occurrence:
+\code{\link[=sample_occurrences_from_raster]{sample_occurrences_from_raster()}},
+\code{\link[=simulate_random_walk]{simulate_random_walk()}},
+\code{\link[=simulate_timeseries]{simulate_timeseries()}}
 }
 \concept{occurrence}

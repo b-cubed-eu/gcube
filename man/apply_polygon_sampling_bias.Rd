@@ -70,7 +70,7 @@ occurrence_bias_sf \%>\%
     theme_minimal()
 }
 \seealso{
-Other detection: 
-\code{\link{apply_manual_sampling_bias}()}
+Other detection:
+\code{\link[=apply_manual_sampling_bias]{apply_manual_sampling_bias()}}
 }
 \concept{detection}

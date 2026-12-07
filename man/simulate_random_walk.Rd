@@ -43,9 +43,9 @@ simulate_random_walk(
 )
 }
 \seealso{
-Other occurrence: 
-\code{\link{create_spatial_pattern}()},
-\code{\link{sample_occurrences_from_raster}()},
-\code{\link{simulate_timeseries}()}
+Other occurrence:
+\code{\link[=create_spatial_pattern]{create_spatial_pattern()}},
+\code{\link[=sample_occurrences_from_raster]{sample_occurrences_from_raster()}},
+\code{\link[=simulate_timeseries]{simulate_timeseries()}}
 }
 \concept{occurrence}

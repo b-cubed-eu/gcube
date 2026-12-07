@@ -78,7 +78,7 @@ sample_from_binormal_circle(
 )
 }
 \seealso{
-Other designation: 
-\code{\link{sample_from_uniform_circle}()}
+Other designation:
+\code{\link[=sample_from_uniform_circle]{sample_from_uniform_circle()}}
 }
 \concept{designation}
