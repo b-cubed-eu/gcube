@@ -32,9 +32,6 @@ b-cubedsupport@meisebotanicgarden.be:
   rightsholder: optional
   funder: single
   license:
-    package:
-      MIT: https://raw.githubusercontent.com/inbo/checklist/refs/heads/main/inst/generic_template/mit.md
-    project:
-      MIT: https://raw.githubusercontent.com/inbo/checklist/refs/heads/main/inst/generic_template/mit.md
-    data:
-      CC BY 4.0: https://raw.githubusercontent.com/inbo/checklist/refs/heads/main/inst/generic_template/cc_by_4_0.md
+    package: []
+    project: []
+    data: []
