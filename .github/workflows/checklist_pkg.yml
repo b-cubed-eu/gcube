@@ -1,0 +1,24 @@
+on:
+  push:
+    branches-ignore:
+      - gh-pages
+
+name: "check package with checklist"
+
+jobs:
+  check-package:
+    runs-on: ubuntu-24.04
+    name: check-package
+    env:
+      CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      RSPM: "https://packagemanager.posit.co/cran/__linux__/noble/latest"
+    permissions:
+      contents: read
+    steps:
+      - name: "Check package with checklist"
+        uses: inbo/actions/check_pkg@main
+        with:
+          cmd: |
+            sudo apt-get update && sudo apt-get install -y libmagick++-dev
+            Rscript -e 'pak::pkg_install("hexSticker")'

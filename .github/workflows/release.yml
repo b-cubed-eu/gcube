@@ -5,17 +5,20 @@ on:
     tags:
       - v*
   workflow_run:
-    workflows: ["check package on main with checklist"]
+    workflows: ["check package with checklist"]
+    branches:
+      - main
     types:
       - completed
 
 jobs:
   publish:
-    runs-on: ubuntu-latest
+    if: ${{ github.event_name == 'push' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-24.04
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
       - name: Get tag
         run: |
           git fetch --tags --force
