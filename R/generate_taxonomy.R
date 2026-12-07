@@ -58,14 +58,15 @@
 #'   seed = 125)
 
 generate_taxonomy <- function(
-    num_species,
-    num_genera,
-    num_families,
-    num_orders = 1,
-    num_classes = 1,
-    num_phyla = 1,
-    num_kingdoms = 1,
-    seed = NA) {
+  num_species,
+  num_genera,
+  num_families,
+  num_orders = 1,
+  num_classes = 1,
+  num_phyla = 1,
+  num_kingdoms = 1,
+  seed = NA
+) {
   ### Start checks
   # 1. Check input type and length
   # Check if numbers are single counts (or dataframe)

@@ -103,11 +103,12 @@
 #'   theme(legend.position = "")
 
 simulate_timeseries <- function(
-    initial_average_occurrences = 50,
-    n_time_points = 1,
-    temporal_function = NA,
-    ...,
-    seed = NA) {
+  initial_average_occurrences = 50,
+  n_time_points = 1,
+  temporal_function = NA,
+  ...,
+  seed = NA
+) {
   ### Start checks
   # 1. Check input type and length
   # Check if initial_average_occurrences is a positive number

@@ -70,10 +70,11 @@
 #' )
 
 sample_from_binormal_circle <- function(
-    observations,
-    p_norm = 0.95,
-    missing_uncertainty = 1000,
-    seed = NA) {
+  observations,
+  p_norm = 0.95,
+  missing_uncertainty = 1000,
+  seed = NA
+) {
   ### Start checks
   # 1. Check input type and length
   # Check if observations is an sf object

@@ -145,9 +145,10 @@ Here we provide an example for a linear trend.
 
 ```{r}
 my_own_linear_function <- function(
-    initial_average_occurrences = initial_average_occurrences,
-    n_time_points = n_time_points,
-    coef) {
+  initial_average_occurrences = initial_average_occurrences,
+  n_time_points = n_time_points,
+  coef
+) {
   # Calculate new average abundances over time
   time <- seq_len(n_time_points) - 1
   lambdas <- initial_average_occurrences + (coef * time)

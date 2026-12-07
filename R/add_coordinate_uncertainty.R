@@ -45,8 +45,9 @@
 #' )
 
 add_coordinate_uncertainty <- function(
-    observations,
-    coords_uncertainty_meters = 25) {
+  observations,
+  coords_uncertainty_meters = 25
+) {
   ### Start checks
   # 1. Check input type and length
   # Check if observations is an sf object

@@ -67,9 +67,10 @@
 #'     theme_minimal()
 
 apply_polygon_sampling_bias <- function(
-    occurrences_sf,
-    bias_area,
-    bias_strength = 1) {
+  occurrences_sf,
+  bias_area,
+  bias_strength = 1
+) {
   ### Start checks
   # 1. Check input type and length
   # Check if occurrences_sf is an sf object with point geometry
