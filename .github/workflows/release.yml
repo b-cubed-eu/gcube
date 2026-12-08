@@ -3,28 +3,22 @@ name: Releases
 on:
   push:
     tags:
-      - v*
-  workflow_run:
-    workflows: ["check package with checklist"]
-    branches:
-      - main
-    types:
-      - completed
+      - "v*"
 
 jobs:
   publish:
-    if: ${{ github.event_name == 'push' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-24.04
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Get tag
         run: |
-          git fetch --tags --force
-          TAG=$(git tag --contains $(git rev-parse HEAD))
-          TAG_BODY=$(git tag --contains $(git rev-parse HEAD) --format='%(contents)')
-          echo "tag=$TAG" >> $GITHUB_ENV
+          TAG="${GITHUB_REF_NAME}"
+          TAG_BODY=$(git tag -l "$TAG" --format='%(contents)')
+          echo "tag=$TAG" >> "$GITHUB_ENV"
           echo "$TAG_BODY" > body.md
       - uses: ncipollo/release-action@v1
         with:
