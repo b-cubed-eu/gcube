@@ -14,7 +14,7 @@ allowed:
       New submission
 
       Found the following (possibly) invalid ROR IDs:
-        ID: 00j54wy13  (from: DESCRIPTION)
+        ID: 00j54wy13	(from: DESCRIPTION)
 required:
 - CITATION
 - DESCRIPTION
