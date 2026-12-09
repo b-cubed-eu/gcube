@@ -124,13 +124,14 @@
 #'   )
 
 sample_observations <- function(
-    occurrences,
-    detection_probability = 1,
-    sampling_bias = c("no_bias", "polygon", "manual"),
-    bias_area = NA,
-    bias_strength = 1,
-    bias_weights = NA,
-    seed = NA) {
+  occurrences,
+  detection_probability = 1,
+  sampling_bias = c("no_bias", "polygon", "manual"),
+  bias_area = NA,
+  bias_strength = 1,
+  bias_weights = NA,
+  seed = NA
+) {
   ### Start checks
   # 1. Check input type and length
   # Check if occurrences is an sf object

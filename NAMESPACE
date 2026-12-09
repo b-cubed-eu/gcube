@@ -24,27 +24,35 @@ export(virtualsample_to_sf)
 import(assertthat)
 import(dplyr)
 import(sf)
-importFrom(gstat,gstat)
-importFrom(gstat,vgm)
+importFrom(gstat,
+  gstat,
+  vgm
+)
 importFrom(methods,formalArgs)
 importFrom(mnormt,rmnorm)
-importFrom(purrr,map)
-importFrom(purrr,pmap)
-importFrom(purrr,quietly)
+importFrom(purrr,
+  map,
+  pmap,
+  quietly
+)
 importFrom(rlang,.data)
-importFrom(stats,predict)
-importFrom(stats,rbinom)
-importFrom(stats,rnorm)
-importFrom(stats,rpois)
-importFrom(stats,runif)
-importFrom(stats,setNames)
-importFrom(terra,crs)
-importFrom(terra,extract)
-importFrom(terra,global)
-importFrom(terra,rast)
-importFrom(terra,rasterize)
-importFrom(terra,res)
-importFrom(terra,spatSample)
-importFrom(terra,vect)
+importFrom(stats,
+  predict,
+  rbinom,
+  rnorm,
+  rpois,
+  runif,
+  setNames
+)
+importFrom(terra,
+  crs,
+  extract,
+  global,
+  rast,
+  rasterize,
+  res,
+  spatSample,
+  vect
+)
 importFrom(tidyr,unnest)
 importFrom(vegan,decostand)

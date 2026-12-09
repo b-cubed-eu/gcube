@@ -100,10 +100,11 @@
 #' }
 
 map_filter_observations <- function(
-    df,
-    nested = TRUE,
-    arg_list = NA,
-    progress = FALSE) {
+  df,
+  nested = TRUE,
+  arg_list = NA,
+  progress = FALSE
+) {
   ### Start checks
   # 1. Check input type and length
   # Check if df is a dataframe

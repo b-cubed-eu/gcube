@@ -81,13 +81,14 @@
 #'   theme_minimal()
 
 simulate_occurrences <- function(
-    species_range,
-    initial_average_occurrences = 50,
-    spatial_pattern = c("random", "clustered"),
-    n_time_points = 1,
-    temporal_function = NA,
-    ...,
-    seed = NA) {
+  species_range,
+  initial_average_occurrences = 50,
+  spatial_pattern = c("random", "clustered"),
+  n_time_points = 1,
+  temporal_function = NA,
+  ...,
+  seed = NA
+) {
   ### Start checks
   # 1. Check input type and length
   # Check if species_range is an sf object

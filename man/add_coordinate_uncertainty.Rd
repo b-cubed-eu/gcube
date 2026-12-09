@@ -48,11 +48,11 @@ add_coordinate_uncertainty(
 )
 }
 \seealso{
-Other main: 
-\code{\link{filter_observations}()},
-\code{\link{grid_designation}()},
-\code{\link{sample_observations}()},
-\code{\link{simulate_occurrences}()},
-\code{\link{virtualsample_to_sf}()}
+Other main:
+\code{\link[=filter_observations]{filter_observations()}},
+\code{\link[=grid_designation]{grid_designation()}},
+\code{\link[=sample_observations]{sample_observations()}},
+\code{\link[=simulate_occurrences]{simulate_occurrences()}},
+\code{\link[=virtualsample_to_sf]{virtualsample_to_sf()}}
 }
 \concept{main}

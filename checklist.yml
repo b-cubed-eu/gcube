@@ -5,11 +5,16 @@ allowed:
   notes:
   - motivation: This is just a note that reminds CRAN maintainers to check that the
       submission comes actually from his maintainer and not anybody else.
+      00j54wy13 is the valid ROR ID for INBO, but ror.org throttles automated
+      requests from R CMD check (HTTP 429).
     value: |-
       checking CRAN incoming feasibility ... NOTE
       Maintainer: 'Ward Langeraert <ward.langeraert@inbo.be>'
 
       New submission
+
+      Found the following (possibly) invalid ROR IDs:
+        ID: 00j54wy13	(from: DESCRIPTION)
 required:
 - CITATION
 - DESCRIPTION

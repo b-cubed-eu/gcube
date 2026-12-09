@@ -33,10 +33,11 @@
 #' )
 
 simulate_random_walk <- function(
-    initial_average_occurrences = 50,
-    n_time_points = 10,
-    sd_step = 0.05,
-    seed = NA) {
+  initial_average_occurrences = 50,
+  n_time_points = 10,
+  sd_step = 0.05,
+  seed = NA
+) {
   ### Start checks
   # 1. Check input type and length
   # Check if initial_average_occurrences is a positive number

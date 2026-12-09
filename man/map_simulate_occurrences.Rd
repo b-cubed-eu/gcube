@@ -84,11 +84,11 @@ map_simulate_occurrences(
 }
 }
 \seealso{
-Other multispecies: 
-\code{\link{generate_taxonomy}()},
-\code{\link{map_add_coordinate_uncertainty}()},
-\code{\link{map_filter_observations}()},
-\code{\link{map_grid_designation}()},
-\code{\link{map_sample_observations}()}
+Other multispecies:
+\code{\link[=generate_taxonomy]{generate_taxonomy()}},
+\code{\link[=map_add_coordinate_uncertainty]{map_add_coordinate_uncertainty()}},
+\code{\link[=map_filter_observations]{map_filter_observations()}},
+\code{\link[=map_grid_designation]{map_grid_designation()}},
+\code{\link[=map_sample_observations]{map_sample_observations()}}
 }
 \concept{multispecies}

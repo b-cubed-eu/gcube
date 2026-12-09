@@ -109,11 +109,11 @@ grid_designation(
 )
 }
 \seealso{
-Other main: 
-\code{\link{add_coordinate_uncertainty}()},
-\code{\link{filter_observations}()},
-\code{\link{sample_observations}()},
-\code{\link{simulate_occurrences}()},
-\code{\link{virtualsample_to_sf}()}
+Other main:
+\code{\link[=add_coordinate_uncertainty]{add_coordinate_uncertainty()}},
+\code{\link[=filter_observations]{filter_observations()}},
+\code{\link[=sample_observations]{sample_observations()}},
+\code{\link[=simulate_occurrences]{simulate_occurrences()}},
+\code{\link[=virtualsample_to_sf]{virtualsample_to_sf()}}
 }
 \concept{main}

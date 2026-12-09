@@ -115,9 +115,9 @@ ggplot(data_abundances, aes(x = time, y = abundance, colour = factor(sim))) +
   theme(legend.position = "")
 }
 \seealso{
-Other occurrence: 
-\code{\link{create_spatial_pattern}()},
-\code{\link{sample_occurrences_from_raster}()},
-\code{\link{simulate_random_walk}()}
+Other occurrence:
+\code{\link[=create_spatial_pattern]{create_spatial_pattern()}},
+\code{\link[=sample_occurrences_from_raster]{sample_occurrences_from_raster()}},
+\code{\link[=simulate_random_walk]{simulate_random_walk()}}
 }
 \concept{occurrence}

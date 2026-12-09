@@ -56,9 +56,10 @@
 #' )
 
 sample_from_uniform_circle <- function(
-    observations,
-    missing_uncertainty = 1000,
-    seed = NA) {
+  observations,
+  missing_uncertainty = 1000,
+  seed = NA
+) {
   ### Start checks
   # 1. Check input type and length
   # Check if observations is an sf object

@@ -93,14 +93,15 @@
 #' )
 
 grid_designation <- function(
-    observations,
-    grid,
-    id_col = "row_names",
-    missing_uncertainty = 1000,
-    seed = NA,
-    aggregate = TRUE,
-    randomisation = c("uniform", "normal"),
-    p_norm = ifelse(tolower(randomisation[1]) == "uniform", NA, 0.95)) {
+  observations,
+  grid,
+  id_col = "row_names",
+  missing_uncertainty = 1000,
+  seed = NA,
+  aggregate = TRUE,
+  randomisation = c("uniform", "normal"),
+  p_norm = ifelse(tolower(randomisation[1]) == "uniform", NA, 0.95)
+) {
   ### Start checks
   # 1. Check input type and length
   # Check if observations is an sf object

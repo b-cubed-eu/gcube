@@ -200,7 +200,7 @@ cube_grid <- st_make_grid(
   buffered_observations,
   n = c(20, 20),
   square = TRUE
-) %>%
+) |>
   st_sf()
 ```
 

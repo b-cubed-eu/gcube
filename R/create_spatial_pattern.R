@@ -88,11 +88,12 @@
 #'   theme_minimal()
 
 create_spatial_pattern <- function(
-    polygon,
-    resolution,
-    spatial_pattern = c("random", "clustered"),
-    seed = NA,
-    n_sim = 1) {
+  polygon,
+  resolution,
+  spatial_pattern = c("random", "clustered"),
+  seed = NA,
+  n_sim = 1
+) {
   ### Start checks
   # 1. Check input type and length
   # Check if polygon is an sf object

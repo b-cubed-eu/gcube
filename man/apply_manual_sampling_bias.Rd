@@ -58,7 +58,7 @@ ggplot() +
   theme_minimal()
 }
 \seealso{
-Other detection: 
-\code{\link{apply_polygon_sampling_bias}()}
+Other detection:
+\code{\link[=apply_polygon_sampling_bias]{apply_polygon_sampling_bias()}}
 }
 \concept{detection}

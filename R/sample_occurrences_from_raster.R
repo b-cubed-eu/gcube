@@ -77,9 +77,10 @@
 #'   theme_minimal()
 
 sample_occurrences_from_raster <- function(
-    raster,
-    time_series,
-    seed = NA) {
+  raster,
+  time_series,
+  seed = NA
+) {
   ### Start checks
   # 1. Check input type and length
   # Check if raster is a SpatRaster object
